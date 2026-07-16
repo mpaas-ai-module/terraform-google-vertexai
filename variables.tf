@@ -83,3 +83,11 @@ variable "vm_image_family" {
 #   description = "accelerator_type"
 # }
 
+
+
+# --- Added from old repo (missing in new as of comparison) ---
+variable "idle_timeout_seconds" {
+  type        = string
+  description = "Idle timeout in seconds before auto-shutdown (e.g. 10800 = 3 hours, 0 = disabled)"
+  default     = "10800"
+}
